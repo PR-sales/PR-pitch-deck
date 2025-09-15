@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitch Deck - Paulo Raimo</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            color: white;
+            scroll-snap-type: y mandatory;
+            overflow-y: scroll;
+            height: 100%;
+        }
+        .slide {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2em;
+            box-sizing: border-box;
+            background: linear-gradient(135deg, #000000 40%, #FF712d 100%);
+            scroll-snap-align: start;
+            position: relative;
+        }
+        .slide-content {
+            max-width: 900px;
+        }
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+        h2 {
+            font-size: 2rem;
+            font-weight: 400;
+            margin-bottom: 2rem;
+            border-bottom: 2px solid #FF712d;
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+        p, li {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 1rem;
+        }
+        .contact-info {
+            margin-top: 2rem;
+        }
+        .contact-info p {
+            margin: 0.5rem 0;
+            font-size: 1.1rem;
+        }
+        .slide-number {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slide">
+        <div class="slide-content">
+            <h1>PAULO SERGIO RAIMO</h1>
+            <p style="font-size: 1.5rem;">Senior Deal Closer | Executivo Sênior de Vendas Consultivas</p>
+        </div>
+        <div class="slide-number">1 / 9</div>
+    </div>
+
+    <div class="slide">
+        <div class="slide-content">
+            <h2>O Desafio do Mercado</h2>
+            <p>Converter um pipeline qualificado em receita recorrente, superando longos ciclos de venda e a perda de oportunidades estratégicas.</p>
+        </div>
+        <div class="slide-number">2 / 9</div>
+    </div>
+
+    <div class="slide">
+        <div class="slide-content">
+            <h2>A Solução</h2>
+            <p>Um especialista focado em conduzir reuniões estratégicas, gerar <strong style="color:#FF712d;">confiança</strong>, contornar objeções e <strong style="color:#FF712d;">garantir o fechamento</strong> de contratos de alto valor.</p>
+        </div>
+        <div class="slide-number">3 / 9</div>
+    </div>
+
+    <div class="slide">
+        <div class="slide-content">
+            <h2>Resumo Profissional</h2>
+            <ul>
+                <li>Senior Deal Closer com mais de <strong>35 anos de atuação</strong> em vendas complexas e liderança comercial.</li>
+                <li>Domínio de técnicas como <strong>SPIN Selling</strong>, PNL aplicada a vendas e negociação avançada.</li>
+                <li>Perfil <strong>estratégico</strong>, comunicador e focado em metas, análise de dados e <strong>resultado financeiro</strong>.</li>
+            </ul>
+        </div>
+        <div class="slide-number">4 / 9</div>
+    </div>
+    
+    <div class="slide">
+        <div class="slide-content">
+            <h2>Experiência Comprovada</h2>
+            <ul>
+                <li><strong>Deal Closer e Consultor Autônomo</strong> (2021 - Atual): Fechamento para startups e EdTechs.</li>
+                <li><strong>Head de Vendas | Blox Education (Cubo Itaú)</strong> (2017-2020): Liderança comercial e fechamento de grandes contas B2B.</li>
+                <li><strong>Diretor Comercial | SBPNL</strong> (2015-2017): Aplicação de neurovendas para crescimento acelerado do faturamento.</li>
+            </ul>
+        </div>
+        <div class="slide-number">5 / 9</div>
+    </div>
+
+    <div class="slide">
+        <div class="slide-content">
+            <h2>Habilidades Comerciais</h2>
+            <p>Vendas B2B e B2C de Alto Ticket • Reuniões Estratégicas com Decisores • Diagnóstico Consultivo • Gestão de Pipeline e CRM • Contorno de Objeções • Fechamento com Autoridade</p>
+        </div>
+        <div class="slide-number">6 / 9</div>
+    </div>
+
+    <div class="slide">
+        <div class="slide-content">
+            <h2>Formação de Destaque</h2>
+            <ul>
+                <li><strong>MBA em Gestão de Negócios</strong> - FGV</li>
+                <li><strong>Pós-graduação em Marketing</strong> - ESPM</li>
+                <li><strong>Formação Closer Profissional</strong> - Barbara Valle</li>
+                <li><strong>Master Practitioner / Trainer Training</strong> - SBPNL</li>
+            </ul>
+        </div>
+        <div class="slide-number">7 / 9</div>
+    </div>
+    
+    <div class="slide">
+        <div class="slide-content">
+            <h2>Objetivo Profissional</h2>
+            <p>Atuar como <strong>Senior Deal Closer</strong> ou <strong>Executivo Sênior de Vendas</strong> em oportunidades com metas desafiadoras, pipeline qualificado e estrutura para escalar resultados.</p>
+        </div>
+        <div class="slide-number">8 / 9</div>
+    </div>
+
+    <div class="slide">
+        <div class="slide-content">
+            <h1>Vamos Conversar?</h1>
+            <div class="contact-info">
+                <p>Paulo Sergio Raimo</p>
+                <p>(11) 94724-1615</p>
+                <p>paulo.raimo@pauloraimo.com.br</p>
+                <p>pauloraimo.com.br</p>
+            </div>
+        </div>
+        <div class="slide-number">9 / 9</div>
+    </div>
+
+</body>
+</html>
